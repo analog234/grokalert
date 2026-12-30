@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GROKALERT</string>
+    <string name="default_alert_title">URGENT: CHECK YOUR AI AGENT!</string>
+    <string name="alarm_channel_name">Urgent GROKALERT alarms</string>
+    <string name="alarm_channel_description">Full-screen urgent alarms that ring until acknowledged</string>
+    <string name="stop_alarm">STOP ALARM / ACKNOWLEDGE</string>
+    <string name="copy_token">Copy Token</string>
+    <string name="refresh_token">Refresh</string>
+    <string name="test_alarm">Test Alarm (5s)</string>
+    <string name="notification_permission">Notifications</string>
+    <string name="fullscreen_permission">Full-screen notifications</string>
+    <string name="dnd_permission">Do Not Disturb access</string>
+    <string name="battery_permission">Battery optimization exemption</string>
+    <string name="exact_alarm_permission">Exact alarms (for Test Alarm)</string>
+</resources>
